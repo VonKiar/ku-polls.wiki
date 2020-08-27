@@ -1,4 +1,4 @@
-Functional
+### Functional
 * Multiple choice design.
 * Pre-submission editable.
 * Pre-submission viewable.
@@ -11,7 +11,7 @@ Functional
 * Voting is not allowed after closing date.
 * Modifying is not allowed after closing date.
 
-Non-Functional
+### Non-Functional
 * Back-up data(Recoverable).
 * Web-Application's response time.
 * Transparency.
