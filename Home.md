@@ -1,2 +1,2 @@
-##### [[Vision Statement]]
-##### [[Requirements]]
+[[Vision Statement]]
+[[Requirements]]
